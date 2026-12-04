@@ -2,15 +2,15 @@
 <h2 align="center">♡ Ambat, Tyrhone V.</h2>
 
 <p align="center">
-<i>BSIT Student · Aspiring Developer · Creative Mind</i>
+<i>BSIT Student · ITE 105</i>
 </p>
 <p align="center">
- ✿ learning something new, one line at a time ✿
+  learning something new, one line at a time
 </p>
 
 ---
 
-## ୨ৎ ABOUT ME
+## ABOUT ME
 Hello! I'm **Tyrhone**, a first-year BSIT student from National University Clark.
 I'm currently exploring the world of programming, discovering new technologies, and learning how to turn ideas into something meaningful.
 I'm still a beginner, still making mistakes, and still figuring things out. This GitHub is where I document my progress, store my projects, and keep memories of my journey as an IT student.
@@ -18,10 +18,8 @@ I'm still a beginner, still making mistakes, and still figuring things out. This
 
 ---
 
-## ✧ WHAT I'M LEARNING
+## WHAT I'M LEARNING
 <p align="center">
- 
-<img src="https://skillicons.dev/icons?i=java,html,css,js,github,vscode&theme=light">
  
 </p>
 
@@ -31,9 +29,7 @@ I'm still a beginner, still making mistakes, and still figuring things out. This
 |:---|:---|
 | Java | Programming fundamentals |
 | HTML | Web development |
-| CSS | Styling and layouts |
-| JavaScript | Interactive websites |
-| GitHub | Version control |
+| GitHub | Portfolio |
 
 </p>
 
@@ -62,19 +58,18 @@ I'm still a beginner, still making mistakes, and still figuring things out. This
 
 ---
 
-## ♡ BEYOND THE SCREEN
+## BEYOND THE SCREEN
 A few little things about me:
-- I love gadgets and technology.
+- I love gadgets and social media.
 - I enjoy photography, filming, and editing.
 - Music is a big part of my everyday life.
-- I love collecting albums and little memories.
+- I love collecting albums and figurines.
 - Coffee shops are my happy place.
 
 ---
 
 <p align="center">
  
-<b>thanks for stopping by! ♡</b>
 
 <br>
 
