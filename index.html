@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,241 +6,969 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101b3d">
 <title>Tyrhone Ambat | Comic Book Portfolio</title>
+
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@400;600;700;800;900&display=swap');
 
-:root{
-  --navy:#101b3d; --blue:#1769aa; --red:#e63946; --yellow:#ffd23f;
-  --cream:#fff9e9; --ink:#171717; --white:#fff; --shadow:6px 6px 0 var(--ink);
+:root {
+  --navy:#101b3d;
+  --blue:#1769aa;
+  --red:#e63946;
+  --yellow:#ffd23f;
+  --cream:#fff9e9;
+  --ink:#171717;
+  --white:#fff;
+  --shadow:6px 6px 0 var(--ink);
 }
-*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
-body{
-  font-family:'Nunito',sans-serif;color:var(--ink);line-height:1.65;
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+  scroll-behavior:smooth;
+}
+
+body {
+  font-family:'Nunito',sans-serif;
+  color:var(--ink);
+  line-height:1.65;
   background-color:#f4f0e6;
   background-image:radial-gradient(#101b3d22 1.3px,transparent 1.3px);
   background-size:14px 14px;
-  .profile-picture {
-    width: 220px;
-    height: 220px;
-    object-fit: cover;
-    border: 5px solid #171717;
-    border-radius: 50%;
-    box-shadow: 7px 7px 0 #ffd23f;
-    margin-bottom: 25px;
-    background: white;
 }
+
+.profile-picture {
+  width:220px;
+  height:220px;
+  object-fit:cover;
+  border:5px solid #171717;
+  border-radius:50%;
+  box-shadow:7px 7px 0 #ffd23f;
+  margin-bottom:25px;
+  background:white;
 }
-a{color:inherit;text-decoration:none}
-button{font:inherit}
-.topbar{
-  position:sticky;top:0;z-index:100;background:var(--navy);color:white;
-  border-bottom:4px solid var(--ink);box-shadow:0 4px 0 #0002;
+
+a {
+  color:inherit;
+  text-decoration:none;
 }
-.nav-inner{max-width:1500px;margin:auto;padding:10px 4%;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{font-family:'Bangers',cursive;font-size:1.8rem;letter-spacing:1.5px;color:var(--yellow);white-space:nowrap}
-.nav-links{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
-.nav-links a{
-  font-weight:900;font-size:.83rem;padding:8px 12px;border:2px solid transparent;border-radius:5px;
+
+button {
+  font:inherit;
+}
+
+.topbar {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:var(--navy);
+  color:white;
+  border-bottom:4px solid var(--ink);
+  box-shadow:0 4px 0 #0002;
+}
+
+.nav-inner {
+  max-width:1500px;
+  margin:auto;
+  padding:10px 4%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:18px;
+}
+
+.brand {
+  font-family:'Bangers',cursive;
+  font-size:1.8rem;
+  letter-spacing:1.5px;
+  color:var(--yellow);
+  white-space:nowrap;
+}
+
+.nav-links {
+  display:flex;
+  gap:9px;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+.nav-links a {
+  font-weight:900;
+  font-size:.83rem;
+  padding:8px 12px;
+  border:2px solid transparent;
+  border-radius:5px;
   transition:.2s;
 }
-.nav-links a:hover,.nav-links a:focus{background:var(--yellow);color:var(--ink);border-color:var(--ink);transform:translateY(-2px)}
-.menu-toggle{display:none;background:var(--yellow);border:2px solid var(--ink);padding:7px 11px;font-weight:900}
-main{width:100%;overflow:hidden}
-.hero{
-  min-height:82vh;display:grid;place-items:center;text-align:center;padding:85px 6%;
-  color:white;position:relative;border-bottom:5px solid var(--ink);
+
+.nav-links a:hover,
+.nav-links a:focus {
+  background:var(--yellow);
+  color:var(--ink);
+  border-color:var(--ink);
+  transform:translateY(-2px);
+}
+
+.menu-toggle {
+  display:none;
+  background:var(--yellow);
+  border:2px solid var(--ink);
+  padding:7px 11px;
+  font-weight:900;
+}
+
+main {
+  width:100%;
+  overflow:hidden;
+}
+
+.hero {
+  min-height:82vh;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  padding:85px 6%;
+  color:white;
+  position:relative;
+  border-bottom:5px solid var(--ink);
   background:
     radial-gradient(circle at 15% 20%,#ffffff24 0 3px,transparent 4px),
     radial-gradient(circle at 85% 70%,#ffffff24 0 3px,transparent 4px),
     linear-gradient(135deg,#10234d 0%,#1769aa 55%,#e63946 100%);
   background-size:28px 28px,32px 32px,auto;
 }
-.hero:before,.hero:after{content:"";position:absolute;width:180px;height:180px;border:5px solid var(--ink);background:var(--yellow);clip-path:polygon(50% 0,61% 35%,98% 20%,72% 52%,100% 80%,62% 70%,50% 100%,38% 70%,0 80%,28% 52%,2% 20%,39% 35%);opacity:.95}
-.hero:before{top:8%;left:5%;transform:rotate(-13deg)}
-.hero:after{bottom:5%;right:5%;transform:rotate(16deg) scale(.7);background:var(--red)}
-.hero-content{position:relative;z-index:1;max-width:1000px}
-.burst{display:inline-block;background:var(--yellow);color:var(--ink);padding:8px 22px;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);font-family:'Bangers',cursive;letter-spacing:2px;transform:rotate(-2deg);margin-bottom:25px}
-.hero h1{font-family:'Bangers',cursive;font-size:clamp(3.6rem,10vw,8rem);line-height:.95;letter-spacing:3px;text-shadow:5px 5px 0 var(--ink);margin-bottom:18px}
-.hero h1 span{color:var(--yellow)}
-.hero p{font-size:clamp(1rem,2vw,1.3rem);font-weight:800}
-.hero .hero-sub{margin:12px auto 28px;color:#fff6d5}
-.comic-btn{
- display:inline-block;background:var(--yellow);color:var(--ink);font-weight:1000;
- border:3px solid var(--ink);padding:12px 22px;box-shadow:5px 5px 0 var(--ink);
- transition:.18s;cursor:pointer
+
+.hero:before,
+.hero:after {
+  content:"";
+  position:absolute;
+  width:180px;
+  height:180px;
+  border:5px solid var(--ink);
+  background:var(--yellow);
+  clip-path:polygon(50% 0,61% 35%,98% 20%,72% 52%,100% 80%,62% 70%,50% 100%,38% 70%,0 80%,28% 52%,2% 20%,39% 35%);
+  opacity:.95;
 }
-.comic-btn:hover{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink);background:#fff}
-.comic-btn.red{background:var(--red);color:white}
-main section{scroll-margin-top:90px;padding:75px max(5%,calc((100% - 1250px)/2));}
-.section-heading{display:flex;align-items:center;gap:15px;margin-bottom:30px}
-.section-heading h2{font-family:'Bangers',cursive;font-size:clamp(2.2rem,5vw,3.4rem);letter-spacing:2px}
-.section-heading:after{content:"";height:5px;background:var(--ink);flex:1;transform:skew(-25deg)}
-.panel{background:var(--cream);border:4px solid var(--ink);box-shadow:var(--shadow);padding:clamp(22px,4vw,42px);position:relative}
-.panel:before{content:"";position:absolute;top:10px;right:10px;width:12px;height:12px;border:2px solid var(--ink);border-radius:50%;background:var(--red)}
-.about-grid{display:grid;grid-template-columns:1.4fr .8fr;gap:28px;align-items:stretch}
-.about-copy p{margin:0 0 15px;font-size:1.05rem}
-.speech{background:var(--yellow);border:3px solid var(--ink);padding:20px;font-weight:900;font-size:1.15rem;box-shadow:4px 4px 0 var(--ink);align-self:center;position:relative;transform:rotate(1deg)}
-.speech:after{content:"";position:absolute;bottom:-18px;left:35px;border-width:18px 18px 0 0;border-style:solid;border-color:var(--ink) transparent transparent transparent}
-.sticker{display:inline-block;background:var(--red);color:white;font-family:'Bangers',cursive;letter-spacing:1px;padding:5px 13px;border:2px solid var(--ink);transform:rotate(-3deg);margin-bottom:14px}
-.learning{background:#d9edff}
-.table-wrap{overflow-x:auto;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--ink);background:white}
-table{width:100%;border-collapse:collapse;min-width:550px}
-th{background:var(--blue);color:white;font-family:'Bangers',cursive;letter-spacing:1px;font-size:1.25rem;padding:15px;border:2px solid var(--ink)}
-td{padding:14px;text-align:center;border:2px solid var(--ink);font-weight:700}
-tbody tr:nth-child(even){background:#fff1bf}
-tbody tr:hover{background:#ffe07a}
-.task-section{background:#fff4d0}
-.final-section{background:#ffdfe0}
-.task-link{color:#075a9c;text-decoration:underline;text-underline-offset:3px}
-.task-link:hover{color:var(--red)}
-.interests-section{background:#dcecff}
-.interest-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
-.interest-card{background:white;border:3px solid var(--ink);padding:22px;box-shadow:4px 4px 0 var(--ink);font-weight:900;transition:.2s}
-.interest-card:hover{transform:translateY(-7px) rotate(-1deg);background:var(--yellow)}
-.interest-card span{display:block;font-size:2rem;margin-bottom:8px}
-.footer{background:var(--navy);color:white;text-align:center;padding:42px 20px;border-top:5px solid var(--ink)}
-.footer .signoff{font-family:'Bangers',cursive;color:var(--yellow);font-size:2rem;letter-spacing:2px}
-.back-home{
- position:fixed;right:22px;bottom:22px;z-index:90;background:var(--yellow);color:var(--ink);
- border:3px solid var(--ink);padding:11px 16px;font-weight:1000;box-shadow:4px 4px 0 var(--ink);
- opacity:0;pointer-events:none;transform:translateY(12px);transition:.2s
+
+.hero:before {
+  top:8%;
+  left:5%;
+  transform:rotate(-13deg);
 }
-.back-home.show{opacity:1;pointer-events:auto;transform:translateY(0)}
-.back-home:hover{background:var(--red);color:white}
-@media(max-width:760px){
- .nav-inner{flex-wrap:wrap}.menu-toggle{display:block}
- .nav-links{display:none;width:100%;flex-direction:column;align-items:stretch;padding:8px 0}
- .nav-links.open{display:flex}.nav-links a{text-align:center;background:#ffffff12}
- .hero{min-height:72vh}.hero:before{width:90px;height:90px;left:2%;top:5%}
- .hero:after{width:100px;height:100px;right:0}
- .about-grid{grid-template-columns:1fr}
- main section{padding:55px 5%}
+
+.hero:after {
+  bottom:5%;
+  right:5%;
+  transform:rotate(16deg) scale(.7);
+  background:var(--red);
 }
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important}}
+
+.hero-content {
+  position:relative;
+  z-index:1;
+  max-width:1000px;
+}
+
+.burst {
+  display:inline-block;
+  background:var(--yellow);
+  color:var(--ink);
+  padding:8px 22px;
+  border:3px solid var(--ink);
+  box-shadow:4px 4px 0 var(--ink);
+  font-family:'Bangers',cursive;
+  letter-spacing:2px;
+  transform:rotate(-2deg);
+  margin-bottom:25px;
+}
+
+.hero h1 {
+  font-family:'Bangers',cursive;
+  font-size:clamp(3.6rem,10vw,8rem);
+  line-height:.95;
+  letter-spacing:3px;
+  text-shadow:5px 5px 0 var(--ink);
+  margin-bottom:18px;
+}
+
+.hero h1 span {
+  color:var(--yellow);
+}
+
+.hero p {
+  font-size:clamp(1rem,2vw,1.3rem);
+  font-weight:800;
+}
+
+.hero .hero-sub {
+  margin:12px auto 28px;
+  color:#fff6d5;
+}
+
+.comic-btn {
+  display:inline-block;
+  background:var(--yellow);
+  color:var(--ink);
+  font-weight:1000;
+  border:3px solid var(--ink);
+  padding:12px 22px;
+  box-shadow:5px 5px 0 var(--ink);
+  transition:.18s;
+  cursor:pointer;
+}
+
+.comic-btn:hover {
+  transform:translate(3px,3px);
+  box-shadow:2px 2px 0 var(--ink);
+  background:#fff;
+}
+
+.comic-btn.red {
+  background:var(--red);
+  color:white;
+}
+
+main section {
+  scroll-margin-top:90px;
+  padding:75px max(5%,calc((100% - 1250px)/2));
+}
+
+.section-heading {
+  display:flex;
+  align-items:center;
+  gap:15px;
+  margin-bottom:30px;
+}
+
+.section-heading h2 {
+  font-family:'Bangers',cursive;
+  font-size:clamp(2.2rem,5vw,3.4rem);
+  letter-spacing:2px;
+}
+
+.section-heading:after {
+  content:"";
+  height:5px;
+  background:var(--ink);
+  flex:1;
+  transform:skew(-25deg);
+}
+
+.panel {
+  background:var(--cream);
+  border:4px solid var(--ink);
+  box-shadow:var(--shadow);
+  padding:clamp(22px,4vw,42px);
+  position:relative;
+}
+
+.panel:before {
+  content:"";
+  position:absolute;
+  top:10px;
+  right:10px;
+  width:12px;
+  height:12px;
+  border:2px solid var(--ink);
+  border-radius:50%;
+  background:var(--red);
+}
+
+/* GITHUB SECTION */
+
+.github-section {
+  background:#dcecff;
+}
+
+.github-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:25px;
+}
+
+.github-card {
+  display:block;
+  position:relative;
+  padding:35px 30px;
+  min-height:240px;
+  border:4px solid var(--ink);
+  box-shadow:6px 6px 0 var(--ink);
+  transition:.2s ease;
+  overflow:hidden;
+}
+
+.github-card.overview {
+  background:#fff9e9;
+}
+
+.github-card.repositories {
+  background:#d9edff;
+}
+
+.github-card:hover {
+  transform:translateY(-8px) rotate(-1deg);
+  box-shadow:9px 12px 0 var(--ink);
+}
+
+.github-card .github-icon {
+  display:block;
+  font-size:2.8rem;
+  margin-bottom:12px;
+}
+
+.github-card .github-label {
+  display:inline-block;
+  background:var(--yellow);
+  border:2px solid var(--ink);
+  padding:4px 13px;
+  font-family:'Bangers',cursive;
+  letter-spacing:1px;
+  font-size:1rem;
+  margin-bottom:12px;
+}
+
+.github-card h3 {
+  font-family:'Bangers',cursive;
+  font-size:2rem;
+  letter-spacing:1.5px;
+  line-height:1.2;
+  margin-bottom:10px;
+  color:#1769aa;
+}
+
+.github-card p {
+  font-size:.98rem;
+  font-weight:700;
+  color:#526477;
+  margin-bottom:17px;
+}
+
+.github-card .github-link {
+  font-weight:1000;
+  color:#bd9700;
+  display:inline-block;
+  transition:.2s;
+}
+
+.github-card:hover .github-link {
+  color:var(--red);
+  transform:translateX(5px);
+}
+
+.github-card:focus-visible {
+  outline:4px dashed var(--red);
+  outline-offset:5px;
+}
+
+.github-note {
+  margin-top:25px;
+  font-weight:800;
+  text-align:center;
+  color:#40546b;
+}
+
+/* ABOUT ME */
+
+.about-grid {
+  display:grid;
+  grid-template-columns:1.4fr .8fr;
+  gap:28px;
+  align-items:stretch;
+}
+
+.about-copy p {
+  margin:0 0 15px;
+  font-size:1.05rem;
+}
+
+.speech {
+  background:var(--yellow);
+  border:3px solid var(--ink);
+  padding:20px;
+  font-weight:900;
+  font-size:1.15rem;
+  box-shadow:4px 4px 0 var(--ink);
+  align-self:center;
+  position:relative;
+  transform:rotate(1deg);
+}
+
+.speech:after {
+  content:"";
+  position:absolute;
+  bottom:-18px;
+  left:35px;
+  border-width:18px 18px 0 0;
+  border-style:solid;
+  border-color:var(--ink) transparent transparent transparent;
+}
+
+.sticker {
+  display:inline-block;
+  background:var(--red);
+  color:white;
+  font-family:'Bangers',cursive;
+  letter-spacing:1px;
+  padding:5px 13px;
+  border:2px solid var(--ink);
+  transform:rotate(-3deg);
+  margin-bottom:14px;
+}
+
+.learning {
+  background:#d9edff;
+}
+
+.table-wrap {
+  overflow-x:auto;
+  border:3px solid var(--ink);
+  box-shadow:4px 4px 0 var(--ink);
+  background:white;
+}
+
+table {
+  width:100%;
+  border-collapse:collapse;
+  min-width:550px;
+}
+
+th {
+  background:var(--blue);
+  color:white;
+  font-family:'Bangers',cursive;
+  letter-spacing:1px;
+  font-size:1.25rem;
+  padding:15px;
+  border:2px solid var(--ink);
+}
+
+td {
+  padding:14px;
+  text-align:center;
+  border:2px solid var(--ink);
+  font-weight:700;
+}
+
+tbody tr:nth-child(even) {
+  background:#fff1bf;
+}
+
+tbody tr:hover {
+  background:#ffe07a;
+}
+
+.task-section {
+  background:#fff4d0;
+}
+
+.final-section {
+  background:#ffdfe0;
+}
+
+.task-link {
+  color:#075a9c;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+
+.task-link:hover {
+  color:var(--red);
+}
+
+.interests-section {
+  background:#dcecff;
+}
+
+.interest-grid {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(210px,1fr));
+  gap:18px;
+}
+
+.interest-card {
+  background:white;
+  border:3px solid var(--ink);
+  padding:22px;
+  box-shadow:4px 4px 0 var(--ink);
+  font-weight:900;
+  transition:.2s;
+}
+
+.interest-card:hover {
+  transform:translateY(-7px) rotate(-1deg);
+  background:var(--yellow);
+}
+
+.interest-card span {
+  display:block;
+  font-size:2rem;
+  margin-bottom:8px;
+}
+
+.footer {
+  background:var(--navy);
+  color:white;
+  text-align:center;
+  padding:42px 20px;
+  border-top:5px solid var(--ink);
+}
+
+.footer .signoff {
+  font-family:'Bangers',cursive;
+  color:var(--yellow);
+  font-size:2rem;
+  letter-spacing:2px;
+}
+
+.back-home {
+  position:fixed;
+  right:22px;
+  bottom:22px;
+  z-index:90;
+  background:var(--yellow);
+  color:var(--ink);
+  border:3px solid var(--ink);
+  padding:11px 16px;
+  font-weight:1000;
+  box-shadow:4px 4px 0 var(--ink);
+  opacity:0;
+  pointer-events:none;
+  transform:translateY(12px);
+  transition:.2s;
+}
+
+.back-home.show {
+  opacity:1;
+  pointer-events:auto;
+  transform:translateY(0);
+}
+
+.back-home:hover {
+  background:var(--red);
+  color:white;
+}
+
+@media(max-width:760px) {
+  .nav-inner {
+    flex-wrap:wrap;
+  }
+
+  .menu-toggle {
+    display:block;
+  }
+
+  .nav-links {
+    display:none;
+    width:100%;
+    flex-direction:column;
+    align-items:stretch;
+    padding:8px 0;
+  }
+
+  .nav-links.open {
+    display:flex;
+  }
+
+  .nav-links a {
+    text-align:center;
+    background:#ffffff12;
+  }
+
+  .hero {
+    min-height:72vh;
+  }
+
+  .hero:before {
+    width:90px;
+    height:90px;
+    left:2%;
+    top:5%;
+  }
+
+  .hero:after {
+    width:100px;
+    height:100px;
+    right:0;
+  }
+
+  .about-grid {
+    grid-template-columns:1fr;
+  }
+
+  .github-grid {
+    grid-template-columns:1fr;
+  }
+
+  main section {
+    padding:55px 5%;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  * {
+    scroll-behavior:auto;
+    transition:none!important;
+  }
+}
 </style>
 </head>
+
 <body id="home">
+
 <nav class="topbar" aria-label="Main navigation">
- <div class="nav-inner">
-  <a class="brand" href="#home">TYRHONE'S UNIVERSE ✦</a>
-  <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">☰ MENU</button>
-  <div class="nav-links" id="navLinks">
-   <a href="#home">HOME</a><a href="#about">ABOUT ME</a><a href="#learning">LEARNING</a>
-   <a href="#midterm">MIDTERM</a><a href="#final">FINAL</a><a href="#interests">BEYOND THE SCREEN</a>
+  <div class="nav-inner">
+
+    <a class="brand" href="#home">TYRHONE'S UNIVERSE ✦</a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-expanded="false" aria-controls="navLinks">
+      ☰ MENU
+    </button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">HOME</a>
+      <a href="#github">GITHUB</a>
+      <a href="#about">ABOUT ME</a>
+      <a href="#learning">LEARNING</a>
+      <a href="#midterm">MIDTERM</a>
+      <a href="#final">FINAL</a>
+      <a href="#interests">BEYOND THE SCREEN</a>
+    </div>
+
   </div>
- </div>
 </nav>
 
 <main>
+
+<!-- HOMEPAGE -->
+
 <header class="hero">
- <div class="hero-content">
- <img src="profile.jpg"
-     alt="My Profile Picture"
-     class="profile-picture">
-  <div class="burst">A STUDENT DEVELOPER ORIGIN STORY</div>
-  <h1>HELLO, <span>WORLD!</span></h1>
-  <p>AMBAT, TYRHONE V.</p>
-  <p></p>BSIT · ITE 105</p>
-  <p class="hero-sub">Learning something new, one line at a time.</p>
-  <a class="comic-btn" href="#about">LET'S MEET THE HERO ↓</a>
- </div>
+  <div class="hero-content">
+
+    <img src="profile.jpg"
+      alt="My Profile Picture"
+      class="profile-picture">
+
+    <div class="burst">A STUDENT DEVELOPER ORIGIN STORY</div>
+
+    <h1>HELLO, <span>WORLD!</span></h1>
+
+    <p>AMBAT, TYRHONE V.</p>
+    <p>BSIT · ITE 105</p>
+
+    <p class="hero-sub">
+      Learning something new, one line at a time.
+    </p>
+
+    <a class="comic-btn" href="#github">
+      EXPLORE MY UNIVERSE ↓
+    </a>
+
+  </div>
 </header>
 
-<section id="about">
- <div class="section-heading"><h2>01. ABOUT ME</h2></div>
- <div class="about-grid">
-  <div class="panel about-copy">
-   <span class="sticker">THE PERSON BEHIND THE CODE</span>
-   <p>Hello! I'm <strong>Tyrhone</strong>, a first-year BSIT student from <strong>National University Clark</strong>.</p>
-   <p>I'm currently exploring the world of programming and learning how to turn ideas into computer language and into something meaningful.</p>
-   <p>I'm still a beginner, still making mistakes, and still figuring things out. This GitHub is where I document my progress, store my projects, and keep memories of my journey as an IT student.</p>
+<!-- GITHUB SECTION -->
+
+<section id="github" class="github-section">
+
+  <div class="section-heading">
+    <h2>01. GITHUB</h2>
   </div>
-  <div class="speech">“Every expert was once a beginner.”<br><small>— Keep learning. Keep leveling up!</small></div>
- </div>
+
+  <p style="font-weight:800;margin-bottom:25px">
+    Welcome to my little corner of GitHub! Explore my profile
+    and check out the projects and activities I've been working on.
+  </p>
+
+  <div class="github-grid">
+
+    <!-- GITHUB OVERVIEW -->
+
+    <a class="github-card overview"
+      href="https://github.com/YOUR_GITHUB_USERNAME"
+      target="_blank"
+      rel="noopener noreferrer">
+
+      <span class="github-icon">🐙</span>
+
+      <span class="github-label">EXPLORE MY PROFILE</span>
+
+      <h3>GITHUB OVERVIEW</h3>
+
+      <p>
+        Get to know my GitHub profile, see my contributions,
+        activity, and everything about my journey as a student developer.
+      </p>
+
+      <span class="github-link">
+        VIEW MY GITHUB PROFILE →
+      </span>
+
+    </a>
+
+    <!-- MY REPOSITORIES -->
+
+    <a class="github-card repositories"
+      href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories"
+      target="_blank"
+      rel="noopener noreferrer">
+
+      <span class="github-icon">📂</span>
+
+      <span class="github-label">CHECK MY PROJECTS</span>
+
+      <h3>MY REPOSITORIES</h3>
+
+      <p>
+        Explore my repositories, programming activities,
+        laboratory tasks, and projects I've created while learning Java.
+      </p>
+
+      <span class="github-link">
+        EXPLORE REPOSITORIES →
+      </span>
+
+    </a>
+
+  </div>
+
+  <p class="github-note">
+    ✦ Every repository is another step in my learning journey. ✦
+  </p>
+
 </section>
+
+<!-- ABOUT ME -->
+
+<section id="about">
+
+  <div class="section-heading">
+    <h2>02. ABOUT ME</h2>
+  </div>
+
+  <div class="about-grid">
+
+    <div class="panel about-copy">
+
+      <span class="sticker">THE PERSON BEHIND THE CODE</span>
+
+      <p>
+        Hello! I'm <strong>Tyrhone</strong>, a first-year BSIT student
+        from <strong>National University Clark</strong>.
+      </p>
+
+      <p>
+        I'm currently exploring the world of programming and learning
+        how to turn ideas into computer language and into something meaningful.
+      </p>
+
+      <p>
+        I'm still a beginner, still making mistakes, and still figuring
+        things out. This GitHub is where I document my progress, store
+        my projects, and keep memories of my journey as an IT student.
+      </p>
+
+    </div>
+
+    <div class="speech">
+      “Every expert was once a beginner.”
+      <br>
+      <small>— Keep learning. Keep leveling up!</small>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- LEARNING -->
 
 <section id="learning" class="learning">
- <div class="section-heading"><h2>02. WHAT I'M LEARNING</h2></div>
- <div class="table-wrap">
-  <table>
-   <thead><tr><th>Language / Tool</th><th>Learning Focus</th></tr></thead>
-   <tbody>
-    <tr><td>Java</td><td>Programming fundamentals</td></tr>
-    <tr><td>HTML</td><td>Web development</td></tr>
-    <tr><td>GitHub</td><td>Portfolio</td></tr>
-   </tbody>
-  </table>
- </div>
+
+  <div class="section-heading">
+    <h2>03. WHAT I'M LEARNING</h2>
+  </div>
+
+  <div class="table-wrap">
+
+    <table>
+      <thead>
+        <tr>
+          <th>Language / Tool</th>
+          <th>Learning Focus</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr><td>Java</td><td>Programming fundamentals</td></tr>
+        <tr><td>HTML</td><td>Web development</td></tr>
+        <tr><td>GitHub</td><td>Portfolio</td></tr>
+      </tbody>
+    </table>
+
+  </div>
+
 </section>
+
+<!-- MIDTERM ACTIVITIES -->
 
 <section id="midterm" class="task-section">
- <div class="section-heading"><h2>03. MIDTERM ACTIVITIES</h2></div>
- <div class="table-wrap">
-  <table>
-   <thead><tr><th>No.</th><th>Laboratory Task</th><th>Description / Topic</th></tr></thead>
-   <tbody>
-    <tr><td>01</td><td><a class="task-link" href="Midterm_Task1.pdf">Midterm Lab Task #1</a></td><td>2 Dimensional Arrays</td></tr>
-    <tr><td>02</td><td><a class="task-link" href="Midterm_Task2.pdf">Midterm Lab Task #2</a></td><td>3 Dimensional Arrays</td></tr>
-    <tr><td>03</td><td><a class="task-link" href="Midterm_Task3.pdf">Midterm Lab Task #3</a></td><td>Java Methods</td></tr>
-   </tbody>
-  </table>
- </div>
+
+  <div class="section-heading">
+    <h2>04. MIDTERM ACTIVITIES</h2>
+  </div>
+
+  <div class="table-wrap">
+
+    <table>
+      <thead>
+        <tr>
+          <th>No.</th>
+          <th>Laboratory Task</th>
+          <th>Description / Topic</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>01</td>
+          <td><a class="task-link" href="Midterm_Task1.pdf">Midterm Lab Task #1</a></td>
+          <td>2 Dimensional Arrays</td>
+        </tr>
+
+        <tr>
+          <td>02</td>
+          <td><a class="task-link" href="Midterm_Task2.pdf">Midterm Lab Task #2</a></td>
+          <td>3 Dimensional Arrays</td>
+        </tr>
+
+        <tr>
+          <td>03</td>
+          <td><a class="task-link" href="Midterm_Task3.pdf">Midterm Lab Task #3</a></td>
+          <td>Java Methods</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
 </section>
+
+<!-- FINAL ACTIVITIES -->
 
 <section id="final" class="final-section">
- <div class="section-heading"><h2>04. FINAL ACTIVITIES</h2></div>
- <div class="table-wrap">
-  <table>
-   <thead><tr><th>No.</th><th>Laboratory Task</th><th>Description / Topic</th></tr></thead>
-   <tbody>
-    <tr><td>01</td><td><a class="task-link" href="YOUR_FINAL_TASK_1_LINK">Final Lab Task #1</a></td><td>To be updated</td></tr>
-    <tr><td>02</td><td><a class="task-link" href="YOUR_FINAL_TASK_2_LINK">Final Lab Task #2</a></td><td>To be updated</td></tr>
-    <tr><td>03</td><td><a class="task-link" href="YOUR_FINAL_TASK_3_LINK">Final Lab Task #3</a></td><td>To be updated</td></tr>
-    <tr><td>04</td><td><a class="task-link" href="YOUR_FINAL_TASK_4_LINK">Final Lab Task #4</a></td><td>To be updated</td></tr>
-    <tr><td>05</td><td><a class="task-link" href="YOUR_FINAL_TASK_5_LINK">Final Lab Task #5</a></td><td>To be updated</td></tr>
-    <tr><td>06</td><td><a class="task-link" href="YOUR_FINAL_TASK_6_LINK">Final Lab Task #6</a></td><td>To be updated</td></tr>
-   </tbody>
-  </table>
- </div>
+
+  <div class="section-heading">
+    <h2>05. FINAL ACTIVITIES</h2>
+  </div>
+
+  <div class="table-wrap">
+
+    <table>
+      <thead>
+        <tr>
+          <th>No.</th>
+          <th>Laboratory Task</th>
+          <th>Description / Topic</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr><td>01</td><td><a class="task-link" href="YOUR_FINAL_TASK_1_LINK">Final Lab Task #1</a></td><td>To be updated</td></tr>
+        <tr><td>02</td><td><a class="task-link" href="YOUR_FINAL_TASK_2_LINK">Final Lab Task #2</a></td><td>To be updated</td></tr>
+        <tr><td>03</td><td><a class="task-link" href="YOUR_FINAL_TASK_3_LINK">Final Lab Task #3</a></td><td>To be updated</td></tr>
+        <tr><td>04</td><td><a class="task-link" href="YOUR_FINAL_TASK_4_LINK">Final Lab Task #4</a></td><td>To be updated</td></tr>
+        <tr><td>05</td><td><a class="task-link" href="YOUR_FINAL_TASK_5_LINK">Final Lab Task #5</a></td><td>To be updated</td></tr>
+        <tr><td>06</td><td><a class="task-link" href="YOUR_FINAL_TASK_6_LINK">Final Lab Task #6</a></td><td>To be updated</td></tr>
+      </tbody>
+    </table>
+
+  </div>
+
 </section>
+
+<!-- INTERESTS -->
 
 <section id="interests" class="interests-section">
- <div class="section-heading"><h2>05. BEYOND THE SCREEN</h2></div>
- <p style="font-weight:800;margin-bottom:22px">A few little things about me:</p>
- <div class="interest-grid">
-  <div class="interest-card"><span>📱</span>I love gadgets and social media.</div>
-  <div class="interest-card"><span>🎥</span>I enjoy photography, filming, and editing.</div>
-  <div class="interest-card"><span>🎧</span>Music is a big part of my everyday life.</div>
-  <div class="interest-card"><span>🧸</span>I love collecting albums and figurines.</div>
-  <div class="interest-card"><span>🌸</span>I love lilies.</div>
-  <div class="interest-card"><span>☕</span>Coffee shops are my happy place.</div>
-  <div class="interest-card"><span>🍀</span>I love color green.</div>
-  <div class="interest-card"><span>🌀</span>I enjoy watching fantasy movies.</div>
-  <div class="interest-card"><span>🍪</span>I love cookies made by my boyfriend.</div>
-  <div class="interest-card"><span>🌍</span>I enjoy learning, exploring, and discovering new things.</div>
- </div>
+
+  <div class="section-heading">
+    <h2>06. BEYOND THE SCREEN</h2>
+  </div>
+
+  <p style="font-weight:800;margin-bottom:22px">
+    A few little things about me:
+  </p>
+
+  <div class="interest-grid">
+
+    <div class="interest-card"><span>📱</span>I love gadgets and social media.</div>
+    <div class="interest-card"><span>🎥</span>I enjoy photography, filming, and editing.</div>
+    <div class="interest-card"><span>🎧</span>Music is a big part of my everyday life.</div>
+    <div class="interest-card"><span>🧸</span>I love collecting albums and figurines.</div>
+    <div class="interest-card"><span>🌸</span>I love lilies.</div>
+    <div class="interest-card"><span>☕</span>Coffee shops are my happy place.</div>
+    <div class="interest-card"><span>🍀</span>I love color green.</div>
+    <div class="interest-card"><span>🌀</span>I enjoy watching fantasy movies.</div>
+    <div class="interest-card"><span>🍪</span>I love cookies made by my boyfriend.</div>
+    <div class="interest-card"><span>🌍</span>I enjoy learning, exploring, and discovering new things.</div>
+
+  </div>
+
 </section>
+
 </main>
 
+<!-- FOOTER -->
+
 <footer class="footer">
- <p class="signoff">TRY AND TRY UNTIL YOU SUCCEED.</p>
- <p>Always believe in yourself! ✦</p>
- <p style="margin-top:15px;font-size:.85rem;opacity:.8">© 2026 · Tyrhone Ambat · My learning journey</p>
+
+  <p class="signoff">TRY AND TRY UNTIL YOU SUCCEED.</p>
+
+  <p>Always believe in yourself! ✦</p>
+
+  <p style="margin-top:15px;font-size:.85rem;opacity:.8">
+    © 2026 · Tyrhone Ambat · My learning journey
+  </p>
+
 </footer>
 
-<a class="back-home" id="backHome" href="#home" aria-label="Back to homepage">↑ BACK TO HOMEPAGE</a>
+<!-- BACK TO HOMEPAGE -->
+
+<a class="back-home" id="backHome"
+  href="#home" aria-label="Back to homepage">
+  ↑ BACK TO HOMEPAGE
+</a>
+
 <script>
-const toggle=document.getElementById('menuToggle');
-const nav=document.getElementById('navLinks');
-toggle.addEventListener('click',()=>{
- const open=nav.classList.toggle('open');
- toggle.setAttribute('aria-expanded',String(open));
+
+const toggle = document.getElementById('menuToggle');
+const nav = document.getElementById('navLinks');
+
+toggle.addEventListener('click', () => {
+
+  const open = nav.classList.toggle('open');
+
+  toggle.setAttribute('aria-expanded', String(open));
+
 });
-nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
- nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');
-}));
-const back=document.getElementById('backHome');
-window.addEventListener('scroll',()=>back.classList.toggle('show',window.scrollY>450));
+
+nav.querySelectorAll('a').forEach(link => {
+
+  link.addEventListener('click', () => {
+
+    nav.classList.remove('open');
+
+    toggle.setAttribute('aria-expanded', 'false');
+
+  });
+
+});
+
+const back = document.getElementById('backHome');
+
+window.addEventListener('scroll', () => {
+
+  back.classList.toggle('show', window.scrollY > 450);
+});
 </script>
 </body>
 </html>
