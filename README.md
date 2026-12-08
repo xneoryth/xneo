@@ -1,19 +1,20 @@
 # Ambat, Tyrhone V. | ITE 105
 **BSIT | NU Clark**
-# 💻 This is my Official Java Projects Repository
-***Programming Language: Java***
+# 💻 This is my Official Java Repository
+**Programming Language: Java**
  
 ---
  
-## 🛠️ Tools in Technologies 
+## What I'm Learning 
 - Java
+- HTML
 - GitHub
 - CodeChum
-- Visual Studio Code
+  
  
 ---
  
-## 📚 Activities Acomplished
+## Activities Acomplished
  
 ### Midterm Activities
 - Midterm Lab Task 1 - 2 Dimensional Arrays
@@ -22,5 +23,4 @@
  
 ---
  
-# Thank you for visiting my repository!
-has context menu
+# Thanks for stopping by!
